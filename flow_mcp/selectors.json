@@ -1,0 +1,131 @@
+{
+  "_help": "Each UI key holds a list of candidates tried in order. Candidate forms: {\"role\": \"button\", \"name\": \"Create\"} | {\"role\": \"button\", \"name_regex\": \"create|generate\"} | {\"text\": \"New project\"} | {\"regex\": \"new project\"} | {\"css\": \"textarea\"}. Edit via the selectors_update tool when Flow's UI changes. Calibrated against the live Flow UI on 2026-10-20 (Pro plan).",
+  "flow_home_url": "https://flow.google.com/",
+  "project_url_fragment": "/project/",
+  "signed_out_markers": [
+    {"role": "button", "name_regex": "^sign in$"},
+    {"role": "link", "name_regex": "^sign in$"}
+  ],
+  "new_project_button": [
+    {"role": "button", "name_regex": "new project"},
+    {"role": "link", "name_regex": "new project"}
+  ],
+  "prompt_box": [
+    {"role": "textbox", "name_regex": "what do you want to create"},
+    {"css": "[contenteditable='true']"},
+    {"css": "textarea"}
+  ],
+  "submit_button": [
+    {"role": "button", "name_regex": "^start generation$"}
+  ],
+  "agent_toggle": [
+    {"role": "button", "name_regex": "^agent$"}
+  ],
+  "settings_button": [
+    {"role": "button", "name_regex": "^settings trigger"}
+  ],
+  "model_menu_button": [
+    {"role": "button", "name_regex": "select model family"}
+  ],
+  "kind_labels": {"image": "Image", "video": "Video"},
+  "tab_labels": {"frames": "Frames", "ingredients": "Ingredients"},
+  "mode_map": {
+    "text_to_video": {"kind": "video", "tab": "ingredients"},
+    "ingredients_to_video": {"kind": "video", "tab": "ingredients"},
+    "frames_to_video": {"kind": "video", "tab": "frames"},
+    "create_image": {"kind": "image"},
+    "image_to_image": {"kind": "image"}
+  },
+  "ingredient_slot": [
+    {"role": "button", "name_regex": "add ingredients to the prompt box"}
+  ],
+  "start_frame_slot": [
+    {"role": "button", "name_regex": "^start$"}
+  ],
+  "end_frame_slot": [
+    {"role": "button", "name_regex": "^end$"}
+  ],
+  "upload_option": [
+    {"role": "button", "name_regex": "^upload media$"}
+  ],
+  "picker_add_button": [
+    {"role": "button", "name_regex": "^add to prompt$"}
+  ],
+  "account_button": [
+    {"role": "button", "name_regex": "^account details$"}
+  ],
+  "account_close": [
+    {"role": "button", "name_regex": "close account panel"}
+  ],
+  "back_button": [
+    {"role": "button", "name_regex": "^back button"}
+  ],
+  "pending_tile_css": "flow-pending-tile",
+  "result_media": "img[alt^='Generated' i], video[src], video source[src]",
+  "download_button": [
+    {"role": "button", "name_regex": "^download media$"}
+  ],
+  "download_options": {
+    "original": "Original size",
+    "720p": "720p",
+    "1080p": "1080p",
+    "4k": "4K",
+    "gif": "GIF",
+    "1k": "1K",
+    "2k": "2K"
+  },
+  "error_regex": "couldn.t generate|could not generate|failed to generate|violat|something went wrong|try a different prompt|unable to generate|not enough credits|out of credits",
+  "known_options": {
+    "_note": "Fallback only, observed 2026-10-20 (Pro). Prefer the live list from flow_generation_options.",
+    "video_models": ["Omni 1.1 Flash", "Veo 3.1 - Lite", "Veo 3.1 - Fast", "Veo 3.1 - Quality"],
+    "image_models": ["Nano Banana 2.1"],
+    "video_aspect_ratios": ["16:9", "9:16"],
+    "image_aspect_ratios": ["16:9", "4:3", "1:1", "3:4", "9:16"],
+    "outputs_per_prompt": [1, 2, 3, 4],
+    "video_resolutions_omni": ["360p", "720p"],
+    "video_durations_omni": ["4s", "6s", "8s", "10s"],
+    "video_download_quality": ["original", "720p", "1080p", "4k (Ultra plan only)", "gif"],
+    "image_download_quality": ["original", "1k", "2k", "4k (Ultra plan only)"]
+  },
+  "clip_tile_group": [
+    {"role": "group"}
+  ],
+  "clip_tile_open": [
+    {"role": "img", "name_regex": "^generated video thumbnail"},
+    {"role": "img"}
+  ],
+  "clip_tile_fallback_click": {"x": 60, "y": 40},
+  "scene_done_button": [
+    {"role": "button", "name_regex": "^done editing scene"}
+  ],
+  "scene_title": [
+    {"role": "heading", "name_regex": "."}
+  ],
+  "extend_add_clip_button": [
+    {"role": "button", "name_regex": "^add clip$"}
+  ],
+  "extend_menuitem": [
+    {"role": "menuitem", "name_regex": "^extend"}
+  ],
+  "extend_prompt_box": [
+    {"role": "textbox", "name_regex": "what happens next"}
+  ],
+  "extend_exit_button": [
+    {"role": "button", "name_regex": "^exit extend mode"}
+  ],
+  "scene_download_button": [
+    {"role": "button", "name_regex": "^download scene$"}
+  ],
+  "scene_creating_regex": "creating scene",
+  "credit_cost_regexes": [
+    "generating will use\\D{0,15}([\\d,]+)\\s*credits?",
+    "will use\\D{0,15}([\\d,]+)"
+  ],
+  "credit_balance_regexes": [
+    "([\\d,]+)\\s*google flow credits",
+    "([\\d,]+)\\s*(?:ai\\s*)?credits?\\s*(?:left|remaining|available)"
+  ],
+  "credit_estimates": {
+    "_note": "Optional fallback if Flow's UI doesn't show a cost. Format: {\"<mode>|<model>\": credits_per_output}. Unverified numbers are never invented here; fill in only what you've observed."
+  }
+}
