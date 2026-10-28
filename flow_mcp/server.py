@@ -23,7 +23,7 @@ except ImportError:  # MCP Python SDK v1
     from mcp.server.fastmcp import Context, FastMCP as _Server, Image
     _SDK_V2 = False
 
-from . import config, studio
+from . import config, licensing, studio
 from .browser import FlowBrowser, FlowError
 
 log = logging.getLogger("flow_mcp")
@@ -1170,6 +1170,7 @@ def main() -> None:
     logging.basicConfig(filename=str(config.LOG_PATH), level=logging.INFO, force=True,
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     log.info("Flow Studio MCP starting (python %s)", sys.version.split()[0])
+    licensing.apply(mcp)
     mcp.run()
 
 

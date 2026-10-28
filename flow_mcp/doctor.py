@@ -11,7 +11,7 @@ import socket
 import sys
 from importlib.metadata import version
 
-from . import config
+from . import config, licensing
 
 
 def _check(name: str, ok: bool, detail: str, fix: str = "", required: bool = True) -> dict:
@@ -60,6 +60,17 @@ def run() -> list[dict]:
         out.append(_check("debug port", not busy,
                           f"port {config.CDP_PORT} is free" if not busy else f"port {config.CDP_PORT} is used by another program",
                           "Set FLOW_CDP_PORT to a free port in the server's environment."))
+
+    if licensing.enabled():
+        ok = licensing.key_format_ok()
+        out.append(_check("licence key", ok,
+                          f"{licensing.KEY_ENV} is set (format ok; validity is checked when the server starts)" if ok
+                          else f"{licensing.KEY_ENV} is not set in this shell (fine if it is in your MCP client's env block)",
+                          f"Buy or copy your key from {licensing.BUY_URL} and put it in the server's env block.",
+                          required=False))
+    else:
+        out.append(_check("licence key", True, "check disabled (FLOW_LICENSE_CHECK=off, development only)",
+                          required=False))
 
     prof = config.PROFILE_DIR
     signed = prof.exists() and any(prof.iterdir()) if prof.exists() else False

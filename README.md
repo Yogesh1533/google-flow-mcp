@@ -33,6 +33,8 @@ keeps a backup).
 
 Then:
 
+0. Put your licence key (starts with `mcp_live_`, from your MCP Marketplace purchases) in the `MCP_LICENSE_KEY` entry of the
+   config block. Without a valid key the server prints why and exits. Treat the key like a password.
 1. Sign in to Google once. Run the login command the installer printed (`python -m flow_mcp.login` using the
    `.venv` Python). A normal Chrome window opens. Sign in, open Flow once, come back and press Enter.
 2. Add the server to your client. Claude Desktop: paste the printed block into its config file, then fully quit and
@@ -97,6 +99,7 @@ Flow's English interface is the only one tested.
 
 ## Licence
 
-MIT. See LICENSE. Read RISKS.md before use.
+Paid software, sold on MCP Marketplace. One licence key per person; see LICENSE. Version 1.0.0 was released under MIT and
+keeps those terms; later versions are under this licence. Read RISKS.md before use.
 
-Issues and questions: open a GitHub issue on this repository.
+Support: use the contact on the MCP Marketplace listing.

@@ -5,9 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "flow-studio-mcp"
 version = "1.0.0"
+license = { file = "LICENSE" }
 description = "MCP server that lets Claude plan and drive Google Flow (images, scenes, videos) in your own Chrome. Windows, macOS, Linux."
 requires-python = ">=3.10"
-dependencies = ["mcp>=1.12", "playwright>=1.49", "imageio-ffmpeg>=0.5"]
+dependencies = ["mcp>=1.12", "playwright>=1.49", "imageio-ffmpeg>=0.5", "mcp-marketplace-license==1.2.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-asyncio>=0.23"]

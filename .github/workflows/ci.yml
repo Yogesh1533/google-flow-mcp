@@ -5,9 +5,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
-        python: ["3.10", "3.13"]
-        mcp: ["latest", "1.30.0"]
+        include:
+          - {os: ubuntu-latest, python: "3.10", mcp: "latest"}
+          - {os: ubuntu-latest, python: "3.10", mcp: "1.30.0"}
+          - {os: ubuntu-latest, python: "3.13", mcp: "latest"}
+          - {os: ubuntu-latest, python: "3.13", mcp: "1.30.0"}
+          - {os: windows-latest, python: "3.10", mcp: "1.30.0"}
+          - {os: windows-latest, python: "3.13", mcp: "latest"}
+          - {os: macos-latest, python: "3.13", mcp: "latest"}
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

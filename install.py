@@ -43,7 +43,8 @@ def claude_desktop_config_path() -> Path:
 
 def server_entry() -> dict:
     return {"command": str(venv_python()), "args": ["-m", "flow_mcp.server"],
-            "env": {"FLOW_STUDIO_HOME": str(Path.home() / "FlowStudio")}}
+            "env": {"FLOW_STUDIO_HOME": str(Path.home() / "FlowStudio"),
+                    "MCP_LICENSE_KEY": "PASTE_YOUR_mcp_live_KEY_HERE"}}
 
 
 def merge_config(path: Path, entry: dict) -> Path | None:
@@ -100,6 +101,8 @@ def main() -> int:
     print("2. Claude Desktop: add this to your config (merge into \"mcpServers\" if you already have servers):")
     print(f"   {cfg}\n{block}\n")
     print("   Claude Code: run\n   claude mcp add flow-studio -- \"%s\" -m flow_mcp.server\n" % py)
+    print("   Replace PASTE_YOUR_mcp_live_KEY_HERE with your licence key (starts with mcp_live_, from your MCP Marketplace purchases).")
+    print("   Treat the key like a password. Do not post it or commit it.\n")
     print("3. Fully quit and reopen Claude Desktop, then ask: \"Run flow_status\".")
     print("4. Read RISKS.md once. This tool automates Google Flow's web UI, which Google does not support.")
 

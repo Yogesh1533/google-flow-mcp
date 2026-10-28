@@ -1,25 +1,33 @@
-MIT License
+Flow Studio MCP: Software Licence Agreement
 
-Copyright (c) 2026 Yogesh Dhakal
+Copyright (c) 2026 Yogesh Dhakal. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This is a plain-language licence. It has not been reviewed by a lawyer.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Grant. When you buy a licence key for Flow Studio MCP (the "Software") through MCP Marketplace, you get a
+   non-exclusive, non-transferable licence to install and run the Software for your own use, or for use inside
+   your own business, on computers you own or control. One licence key covers one person.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. What you may do. You may read the source, modify it for your own use, and keep backup copies.
 
-Note: this software automates the web interface of Google Flow, which Google does not
-offer as a supported integration. Account restrictions and spent credits are your
-responsibility. See RISKS.md.
+3. What you may not do. You may not resell, sublicense, publish, share or redistribute the Software or your
+   modifications of it. You may not share your licence key, or remove, bypass or tamper with the licence check
+   in order to let anyone else use the Software without a key of their own.
+
+4. Earlier release. Version 1.0.0 was published on 2026-10-28 under the MIT licence. Copies of that version that
+   were already obtained keep the MIT terms. This licence applies to every later version.
+
+5. Third-party services. The Software drives Google Flow through its web page. Google does not offer that as a
+   supported integration. You are responsible for your Google account, your credits, and Google's terms. Read
+   RISKS.md before use. The licence check sends your licence key and the listing name to the MCP Marketplace
+   licence service.
+
+6. No warranty. The Software is provided "as is", without warranty of any kind. The author is not liable for
+   lost credits, account suspensions, lost data or any other loss arising from use of the Software, to the
+   extent the law allows. Nothing here limits rights you have under consumer law that cannot be excluded.
+
+7. Refunds. Refunds follow MCP Marketplace's refund terms.
+
+8. Ending. This licence ends if you breach it. A revoked or refunded key stops the Software from starting.
+
+9. Law. This agreement is governed by the laws of New South Wales, Australia.

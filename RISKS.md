@@ -24,10 +24,11 @@ Flow's page could still make a price unreadable; the tool then asks you before i
 - **That profile contains your Google login. Treat the folder like a password:** do not sync, zip, share or commit it.
 - While that Chrome runs, any program on the same computer can control it through the debug port. Avoid it on shared
   or untrusted machines.
-- The server makes no network calls of its own except to `127.0.0.1` for the debug port. Chrome talks to Google. The
-  installer downloads packages from PyPI once.
+- The server's own network calls are: `127.0.0.1` for the debug port, and one licence check at startup (your licence key and
+  the listing name go to the MCP Marketplace licence service; an approval is cached in your system temp folder for
+  24 hours). Chrome talks to Google. The installer downloads packages from PyPI once.
 - It reads only image and video files you point it at, and writes only inside the FlowStudio folder. It reads no
-  secrets and no browser data outside its own profile.
+  secrets and no browser data outside its own profile, apart from your own licence key in `MCP_LICENSE_KEY`.
 - The files it uses are plain Python, readable in the package. `base64` is used to decode screenshots and media bytes
   returned by Chrome's debug protocol.
 
